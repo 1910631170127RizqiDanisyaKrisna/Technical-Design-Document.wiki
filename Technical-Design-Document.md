@@ -1,5 +1,5 @@
 [Incremental Game]
-Content version history
+# Content version history
 | Time	     |  Ver  |	Author               |	Changes/improvement               |
 |------------|-------|-----------------------|------------------------------------|
 | 09-09-2021 |	0.0  |	Rizqi Danisya Krisna |	Initial Document                  |
